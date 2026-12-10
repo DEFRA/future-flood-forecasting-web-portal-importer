@@ -1,6 +1,6 @@
 {
   "name": "future-flood-forecasting-web-portal-importer",
-  "version": "1.29.8",
+  "version": "1.29.9",
   "description": "A set of Node.js Microsoft Azure functions for the import of flood forecasting data.",
   "scripts": {
     "build": "build/src/main/resources/scripts/build.sh",
@@ -11,27 +11,27 @@
   "license": "OGL-UK-3.0",
   "dependencies": {
     "@azure/service-bus": "7.10.0",
-    "axios": "1.21.1",
+    "axios": "1.22.0",
     "jsonstream-next": "3.0.0",
     "moment": "2.31.0",
-    "mssql": "12.7.14",
+    "mssql": "12.8.4",
     "neat-csv": "5.2.0",
     "node-fetch": "2.7.0",
     "pino": "10.4.0"
   },
   "devDependencies": {
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "jest": "30.5.2",
-    "markdownlint-cli": "0.50.0",
+    "markdownlint-cli": "0.50.1",
     "neostandard": "0.14.1",
     "pino-pretty": "13.2.0"
   },
   "overrides": {
     "deepmerge": "4.1.2",
-    "glob": "14.0.6",
+    "glob": "15.0.0",
     "js-yaml": "5.5.0",
     "katex": "0.19.1",
-    "minimatch": "11.0.7",
+    "minimatch": "11.0.10",
     "re2js": "2.10.0"
   }
 }
